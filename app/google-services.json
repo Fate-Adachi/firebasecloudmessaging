@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042862469415",
+    "project_id": "fir-cloudemessaging-98f2b",
+    "storage_bucket": "fir-cloudemessaging-98f2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042862469415:android:7c357b285e95543489b902",
+        "android_client_info": {
+          "package_name": "com.example.firebasecloudmessaging"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByVi_F8L4jCcv_Eo7UboEECOCNCUSBuUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
